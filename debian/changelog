@@ -1,3 +1,9 @@
+kf6-kimageformats (6.10.0-2deepin4) unstable; urgency=medium
+
+  * Bump version to 6.10.0-2deepin4
+
+ -- pengfeixx <913890897@qq.com>  Tue, 15 Dec 2026 15:37:06 +0800
+
 kf6-kimageformats (6.10.0-2deepin3) unstable; urgency=medium
 
   * Skip the XCF and EXR autotests as well, they are architecture-
